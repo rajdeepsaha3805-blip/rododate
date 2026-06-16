@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Select Date & Time - Hangout ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="page-datetime protected-page">
+    <div class="bg-image"></div>
+    <div id="particles-js"></div>
+    <nav class="glass-navbar">
+        <div class="nav-brand" id="logo-reset"><i class="fa-solid fa-heart fa-beat" style="color: #ff4b82;"></i> Hangout Invitation</div>
+    </nav>
+    <main class="container fade-in-up">
+        <div class="glass-card tilt-card datetime-form-card">
+            <div class="card-content">
+                <h2>A few more details... <i class="fa-solid fa-calendar-days text-gradient"></i></h2>
+                <div class="datetime-picker">
+                    <div class="input-group">
+                        <label for="hangout-name"><i class="fa-solid fa-user"></i> Your Name:</label>
+                        <input type="text" id="hangout-name" class="glass-input" placeholder="Enter your name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="hangout-phone"><i class="fa-solid fa-phone"></i> Phone Number:</label>
+                        <input type="tel" id="hangout-phone" class="glass-input" placeholder="Enter your phone number" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="hangout-date"><i class="fa-solid fa-calendar"></i> Select Date:</label>
+                        <input type="date" id="hangout-date" class="glass-input" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="hangout-time"><i class="fa-solid fa-clock"></i> Select Time:</label>
+                        <input type="time" id="hangout-time" class="glass-input" required>
+                    </div>
+                </div>
+                <button id="next-to-celebration" class="btn btn-primary shimmer-btn" disabled>Submit <i class="fa-solid fa-rocket"></i></button>
+            </div>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
